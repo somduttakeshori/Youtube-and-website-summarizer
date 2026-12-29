@@ -12,10 +12,10 @@ from langchain_community.document_loaders import (
 
 # Streamlit App
 st.set_page_config(
-    page_title="LangChain: Summarize Text from YT or Website"
+    page_title="Summarize Text from YT or Website"
 )
 
-st.title("LangChain: Summarize Text from YT or Website")
+st.title("Summarize Text from YT or Website")
 st.subheader("Summarize URL")
 
 # Get Groq API key and URL
